@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "age": 30,
+    "city ": "New York"
+  },
+  {
+    "id": 2,
+    "name": "Abhishek",
+    "age": 21,
+    "city": "Greater noida"
+  },
+  {
+    "id": 2,
+    "name": "Akash",
+    "age": 63,
+    "city": "mathura"
+  },
+  {
+    "id": 2,
+    "name": "Abhishek",
+    "age": 21,
+    "city": "Greater noida"
+  },
+  {
+    "id": 2,
+    "name": "Abhishek",
+    "age": 21,
+    "city": "Greater noida"
+  },
+  {
+    "id": 2,
+    "name": "Abhishek",
+    "age": 21,
+    "city": "Greater noida"
+  },
+  {
+    "id": 2,
+    "name": "Abhishek",
+    "age": 21,
+    "city": "Greater noida"
+  }
+]
